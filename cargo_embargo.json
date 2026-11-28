@@ -1,0 +1,21 @@
+{
+  "features": ["codec-lz4", "lz4", "std"],
+  "min_sdk_version": "29",
+  "package": {
+    "lamfold": {
+      "license_text": ["LICENSE-APACHE", "NOTICE"]
+    },
+    "lamfold-erofs": {
+      "license_text": ["LICENSE-APACHE", "NOTICE"]
+    }
+  },
+  "run_cargo": false,
+  "workspace_excludes": [
+    "lamfold-cpio",
+    "lamfold-cramfs",
+    "lamfold-iso",
+    "lamfold-romfs",
+    "lamfold-squash",
+    "lamfold-udf"
+  ]
+}
